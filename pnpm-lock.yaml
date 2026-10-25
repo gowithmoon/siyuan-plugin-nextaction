@@ -23,7 +23,7 @@ importers:
         version: 10.0.1(eslint@10.8.1(supports-color@8.1.1))
       '@sveltejs/vite-plugin-svelte':
         specifier: ^5.1.1
-        version: 5.1.1(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))
+        version: 5.1.1(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))
       '@types/node':
         specifier: ^26.2.0
         version: 26.2.0
@@ -85,11 +85,11 @@ importers:
         specifier: ^8.67.0
         version: 8.67.0(eslint@10.8.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       vite:
-        specifier: ^6.4.3
-        version: 6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)
+        specifier: ^6.4.4
+        version: 6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)
       vite-plugin-static-copy:
         specifier: ^2.3.2
-        version: 2.3.2(vite@6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))
+        version: 2.3.2(vite@6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))
       webpack:
         specifier: ^5
         version: 5.108.3(esbuild@0.28.1)(postcss@8.5.26)(webpack-cli@7.1.0)
@@ -2280,8 +2280,8 @@ packages:
     peerDependencies:
       vite: ^5.0.0 || ^6.0.0
 
-  vite@6.4.3:
-    resolution: {integrity: sha512-NTKlcQjlAK7MlQoyb6LgaqHc8sso/pVyUJYWMws3jg21uTJw/LddqIFPcPqP6PzpgbIcZyKI85sFE4HBrQDA8A==}
+  vite@6.4.4:
+    resolution: {integrity: sha512-xGjU/SyjeNyb0E4KxXBvYz/1C+3JXuujvf2hXNOtnlcE+58o5ajd9N2/n2VhkiJvpCP2qQasnUpx5PXNeI+p1Q==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -2817,25 +2817,25 @@ snapshots:
 
   '@sveltejs/load-config@0.2.3': {}
 
-  '@sveltejs/vite-plugin-svelte-inspector@4.0.1(@sveltejs/vite-plugin-svelte@5.1.1(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)))(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))':
+  '@sveltejs/vite-plugin-svelte-inspector@4.0.1(@sveltejs/vite-plugin-svelte@5.1.1(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)))(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))':
     dependencies:
-      '@sveltejs/vite-plugin-svelte': 5.1.1(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))
+      '@sveltejs/vite-plugin-svelte': 5.1.1(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))
       debug: 4.4.3(supports-color@8.1.1)
       svelte: 5.57.0(@typescript-eslint/types@8.67.0)
-      vite: 6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)
+      vite: 6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)
     transitivePeerDependencies:
       - supports-color
 
-  '@sveltejs/vite-plugin-svelte@5.1.1(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))':
+  '@sveltejs/vite-plugin-svelte@5.1.1(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))':
     dependencies:
-      '@sveltejs/vite-plugin-svelte-inspector': 4.0.1(@sveltejs/vite-plugin-svelte@5.1.1(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)))(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))
+      '@sveltejs/vite-plugin-svelte-inspector': 4.0.1(@sveltejs/vite-plugin-svelte@5.1.1(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)))(supports-color@8.1.1)(svelte@5.57.0(@typescript-eslint/types@8.67.0))(vite@6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))
       debug: 4.4.3(supports-color@8.1.1)
       deepmerge: 4.3.1
       kleur: 4.1.5
       magic-string: 0.30.21
       svelte: 5.57.0(@typescript-eslint/types@8.67.0)
-      vite: 6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)
-      vitefu: 1.1.3(vite@6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))
+      vite: 6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)
+      vitefu: 1.1.3(vite@6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12))
     transitivePeerDependencies:
       - supports-color
 
@@ -4573,16 +4573,16 @@ snapshots:
       spdx-correct: 3.2.0
       spdx-expression-parse: 3.0.1
 
-  vite-plugin-static-copy@2.3.2(vite@6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)):
+  vite-plugin-static-copy@2.3.2(vite@6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)):
     dependencies:
       chokidar: 3.6.0
       fast-glob: 3.3.3
       fs-extra: 11.3.6
       p-map: 7.0.7
       picocolors: 1.1.1
-      vite: 6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)
+      vite: 6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)
 
-  vite@6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12):
+  vite@6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.4)
@@ -4597,9 +4597,9 @@ snapshots:
       terser: 5.48.0
       tsx: 4.23.12
 
-  vitefu@1.1.3(vite@6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)):
+  vitefu@1.1.3(vite@6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)):
     optionalDependencies:
-      vite: 6.4.3(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)
+      vite: 6.4.4(@types/node@26.2.0)(sass@1.101.0)(terser@5.48.0)(tsx@4.23.12)
 
   watchpack@2.5.2:
     dependencies:
